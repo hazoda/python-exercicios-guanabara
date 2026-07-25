@@ -6,10 +6,23 @@ triplo e raiz quadrada.
 Obs: atenção à ordem de precedência dos operadores.
 """
 
-n = int(input('Digite um número:'))
+'''n = int(input('Digite um número:'))
 d = n * 2
 t = n * 3
 raiz = n ** (1/2)
 print('O dobro de {} vale {}'.format(n, d))
 print('O triplo de {} vale {}'.format(n, t))
-print('A raiz quadrada de {} vale {:.2f}'.format(n, raiz))
+print('A raiz quadrada de {} vale {:.2f}'.format(n, raiz))'''
+
+
+n = int(input('Digite um número:'))
+d = n * 2
+t = n * 3
+raiz = n ** (1/2)
+print(f'O dobro de {n} é {d}, o triplo é {t} e a raiz quadrada é {raiz:.2f}.')
+
+
+
+
+
+''' Fiz uma versão com f-string, que é mais moderna e legível.'''
