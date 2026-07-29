@@ -1,10 +1,9 @@
-"""
-
-Exercício 10 — Conversor de moedas
+'''
+Exercício 06 — Conversor de moedas
 
 Enunciado: Crie um programa que leia quanto dinheiro uma pessoa tem na carteira e mostre quantos dólares ela pode comprar.
-"""
 
+'''
 
 real = float(input('Quantos reais você tem na carteira? R$: '))
 dolar = real / 5.09

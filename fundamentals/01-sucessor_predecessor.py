@@ -1,9 +1,10 @@
-"""
+'''
 Exercício 01 — Sucessor e antecessor
 
 Enunciado: Faça um programa que leia um número inteiro e mostre na tela
 o seu sucessor e o seu antecessor.
-"""
+
+'''
 
 n = int(input('Digite um valor:'))
 s = n + 1

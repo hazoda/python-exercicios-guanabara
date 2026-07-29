@@ -1,8 +1,9 @@
-"""
-Exercício 12 — Calculadora de desconto
+'''
+Exercício 08 — Calculadora de desconto
 
 Enunciado: Crie um programa que leia o preço de um produto e mostre seu novo preço, com 5% de desconto.
-"""
+
+'''
 
 preco = float(input('Digite o preço do produto: R$'))
 desconto = preco * 0.05
