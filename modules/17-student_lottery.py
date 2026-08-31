@@ -5,6 +5,9 @@ Enunciado: Um professor quer sortear um dos seus quatro alunos para apagar o qua
 
 '''
 
+###
+
+'''
 from random import choice
 
 n1 = str(input('Digite o nome do primeiro aluno: '))
@@ -13,25 +16,9 @@ n3 = str(input('Digite o nome do terceiro aluno: '))
 n4 = str(input('Digite o nome do quarto aluno: '))
 print(f'O aluno escolhido foi {choice([n1, n2, n3, n4])}')
 
-###
-
-'''
-
-from random import choice
-
-n1 = str(input('Digite o nome do primeiro aluno: '))
-n2 = str(input('Digite o nome do segundo aluno: '))
-n3 = str(input('Digite o nome do terceiro aluno: '))
-n4 = str(input('Digite o nome do quarto aluno: '))
-lista = [n1, n2, n3, n4]
-escolhido = choice(lista)
-print(f'O aluno escolhido foi {escolhido}')
-
 '''
 
 ###
-
-'''
 
 from random import choice
 n1 = str(input('Digite o nome do primeiro aluno: '))
@@ -42,6 +29,6 @@ lista = [n1, n2, n3, n4]
 escolhido = choice(lista)
 print(f'O aluno escolhido foi {escolhido}')
 
-'''
 
-###Fiz das três formas, mas a que mais gostei foi a primeira, pois é mais simples e direta.###
+
+###Fiz das duas formas, a que mais gostei foi a primeira, pois é mais simples e direta, porém a lista é criada na hora e descartada em seguida, se precisar usar essa lista novamente, teria que recriá-la.###
