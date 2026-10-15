@@ -1,5 +1,5 @@
 '''
-Exercício 09 — Calculadora de salário
+Exercício 13 — Calculadora de salário
 
 Enunciado: Crie um programa que leia o salário de um funcionário e mostre seu novo salário, com 15% de aumento.
 

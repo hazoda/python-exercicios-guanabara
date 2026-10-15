@@ -1,5 +1,5 @@
 '''
-Exercício 12 - Reproduza arquivo MP3.
+Exercício 21 - Reproduza arquivo MP3.
 
 Enunciado: Faça um programa em Python que abra e reproduza o áudio de um arquivo MP3.
 

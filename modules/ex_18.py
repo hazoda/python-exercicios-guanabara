@@ -1,5 +1,5 @@
 '''
-Exercício 16 - Seno, Cosseno e tangente.
+Exercício 18 - Seno, Cosseno e tangente.
 
 Enunciado: Faça um programa que leia um ângulo qualquer e mostre na tela o valor do seno, cosseno e tangente desse ângulo.
 

@@ -1,5 +1,5 @@
 '''
-Exercício 04 — Conversor de unidades de comprimento
+Exercício 08 — Conversor de unidades de medidas
 
 Enunciado: Escreva um programa que leia um valor em metros e o exiba convertido em centímetros e milímetros.
 

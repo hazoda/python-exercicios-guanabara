@@ -1,5 +1,5 @@
 '''
-Exercício 10 - Conversor de Temperaturas
+Exercício 14 - Conversor de Temperaturas
 
 Enunciado: Escreva um programa que converta uma temperatura digitada em °C e converta para °F
 

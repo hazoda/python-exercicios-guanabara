@@ -1,5 +1,5 @@
 '''
-Exercício 02 — Dobro, triplo e raiz quadrada
+Exercício 06 — Dobro, triplo e raiz quadrada
 
 Enunciado: Crie um programa que leia um número e mostre o seu dobro,
 triplo e raiz quadrada.

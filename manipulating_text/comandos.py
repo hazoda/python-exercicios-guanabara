@@ -9,7 +9,7 @@ lower = deixa todas as letras minúsculas
 title = deixa a primeira letra de cada palavra maiúscula
 split = separa a string em uma lista
 replace = substitui uma palava pela outra na string
-
+strip = remove espaços em branco no início e no final da string
 
 '''
 
@@ -50,14 +50,3 @@ Estes serão os exercícios 18, 19, 20, 21, 22 e 23.
 
 
 '''
-
-
-nome = input('Digite seu nome completo: ')
-
-print('Nome em maiúsculas:', nome.upper())
-print('Nome em minúsculas:', nome.lower())
-
-print('Quantidade de letras:', len(nome.replace(' ', '')))
-
-primeiro_nome = nome.split()[0]
-print('Quantidade de letras do primeiro nome:', len(primeiro_nome))

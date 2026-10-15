@@ -1,5 +1,5 @@
 '''
-Exercício 11 - Aluguel de Carros
+Exercício 15 - Aluguel de Carros
 
 
 Enunciado: Escreva um programa que pergunte a quantidade de km percorridos por um carro alugado e a quantidade de dias pelos quais ele foi alugado. Calcule o preço a pagar, 

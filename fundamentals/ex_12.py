@@ -1,5 +1,5 @@
 '''
-Exercício 08 — Calculadora de desconto
+Exercício 12 — Calculadora de desconto
 
 Enunciado: Crie um programa que leia o preço de um produto e mostre seu novo preço, com 5% de desconto.
 

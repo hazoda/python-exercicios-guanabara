@@ -1,10 +1,12 @@
-# 🐍 Exercícios de Python — Curso em Vídeo (Gustavo Guanabara)
+# 🐍 Exercícios de Python para Iniciantes
 
-Repositório com a resolução dos exercícios propostos ao longo do curso de Python do [Curso em Vídeo](https://www.cursoemvideo.com/), como parte do meu processo de aprendizado em back-end.
+Repositório dedicado à prática e ao desenvolvimento dos meus conhecimentos em Python, reunindo exercícios e pequenos desafios realizados ao longo do meu processo de aprendizado em programação e desenvolvimento back-end.
 
-Mais do que "resolver e esquecer", a ideia aqui é documentar o progresso: cada exercício vem com o enunciado original e uma breve nota sobre o que aprendi resolvendo.
+Mais do que apenas resolver exercícios, a ideia deste repositório é **documentar minha evolução**, registrando diferentes conceitos, abordagens e aprendizados adquiridos durante os estudos.
 
-> Este repositório é atualizado conforme avanço nas aulas — os commits ao longo do tempo refletem meu ritmo real de estudo, não uma entrega única.
+Cada exercício busca representar uma etapa do meu aprendizado e contribuir para o desenvolvimento do raciocínio lógico e da prática com Python.
+
+> Este repositório é atualizado continuamente conforme avanço nos estudos. Os commits registram minha evolução ao longo do tempo e refletem meu processo real de aprendizado.
 
 ## Progresso
 

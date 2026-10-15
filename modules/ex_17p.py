@@ -1,5 +1,5 @@
 '''
-Exercício 14 - Cateto oposto e cateto adjacente.
+Exercício 17 - Cateto oposto e cateto adjacente.
 
 Enunciado: Faça um programa que leia o comprimento do cateto oposto e do cateto adjacente de um triângulo retângulo, calcule e mostre o comprimento da hipotenusa.
 

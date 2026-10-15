@@ -1,5 +1,5 @@
 '''
-Exercício 03 — Média de duas notas
+Exercício 07 — Média de duas notas
 
 Enunciado: Desenvolva um programa que leia as duas notas de um aluno,
 calcule e mostre sua média.

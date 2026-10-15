@@ -1,5 +1,5 @@
 '''
-Exercício 01 — Sucessor e antecessor
+Exercício 05 — Sucessor e antecessor
 
 Enunciado: Faça um programa que leia um número inteiro e mostre na tela
 o seu sucessor e o seu antecessor.
